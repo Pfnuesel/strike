@@ -29,6 +29,13 @@ If you’re from Germany, you can also join our march by taking part in the **St
 
 Stay informed via [Instagram](https://www.instagram.com/strike.wef), and [Telegram](https://t.me/+2TxRe_-qBFE3MGFk). Also this website will be updated time by time. **Stay tuned!**
 
+{{< highlight "#EF8023" >}}
+<p><b>Crowdfunding:</b> We are raising money to fund our resistance against the WEF!</p>
+
+{{< button ziel="https://www.crowdify.net/en/projekt/strike-wef" text="Support us now" >}}
+
+{{< /highlight >}}
+
 ---
 # What is the World Economic Forum?
 

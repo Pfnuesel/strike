@@ -8,6 +8,11 @@ draft = false
 +++
 
 # Protestwanderung 2027
+
+{{< highlight "#EF8023" >}}
+<b>Infoanlass in Chur:</b> Hier erfährst du alles was du über die Wanderung wissen musst und kannst Menschen kennenlernen, die auch dabei sind. <b>Dienstag, 8. Dezember um 19 Uhr im Sennhof, Chur</b> {{< /highlight >}}
+
+
 #### 📣 Strike WEF! Tech-Faschismus! Nicht mit uns! 📣
 
 Am **16. + 17. Januar 2027** organisieren wir die einzige Demonstration über mitten im Herzen des Weltwirtschaftsforums. Das grösste, elitärste Treffen der globalen Kapitalist*innen. 🏔️🔥
@@ -26,6 +31,12 @@ Wenn du aus Deutschland kommst, kannst du auch mit der **Bildungsreise von Strik
 
 Stets informiert bleibst du übrigens auf [Instagram](https://www.instagram.com/strike.wef) und auf [Telegram](https://t.me/+2TxRe_-qBFE3MGFk). Auch unsere Webseite wird langsam aktualisiert. **Stay tuned!**
 
+{{< highlight "#EF8023" >}}
+<p><b>Crowdfunding:</b> Wir sammeln Geld, um unseren Widerstand gegen das WEF zu finanzieren!</p>
+
+{{< button ziel="https://www.crowdify.net/de/projekt/strike-wef" text="Jetzt unterstützen" >}}
+
+{{< /highlight >}}
 
 ---
 # Was ist das Weltwirtschaftsforum?

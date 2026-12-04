@@ -87,9 +87,6 @@ The educational and protest trip to Davos brings together around 100 people to c
 Although three content-focused sessions have already taken place, we’ll officially kick off the Educational Trip with this kick-off event. We’ll get to know each other, discuss the Educational Trip’s program, and you’ll have the chance to join a working group. You’ll also receive a "What Is (Strike)WEF 101" guide.
 {{< /termin >}}
 
----
-##### Upcoming events:
-
 {{< termin titel="How to Protest Palantir (and Presentation on the Educational Trip)" datum="Dec. 1, 2026" uhrzeit="5:00 PM – 8:00 PM; 5:00 PM – 6:30 PM" zielgruppe="Educational Trip only; individual registration" modus="präsenz;online" optional="false" color="#ffffff" >}}
 <p><b>Language: English</b></p>
 <p>Palantir is an AI, surveillance, and defense tech company led by far-right billionaires Peter Thiel and Alex Karp. Their technology is integral to the US deportation machine, the genocide in Palestine, the attack on a children's school in Iran, and several current armed conflicts around the globe. In this workshop, we’ll explore what resistance against Palantir looks like across geographies, exchange updates and strategies, and map out the relationship between Peter Thiel, Palantir, and the rise of the fascist right across the world. Participants are encouraged to come ready to share about their work, and with questions that will benefit our organizing in different parts of the world.</p>
@@ -103,6 +100,9 @@ Although three content-focused sessions have already taken place, we’ll offici
 <p>Please register here only if you wish to participate in this event but are not already registered for the entire Educational Trip.</p>
 {{< form-4 >}}
 {{< /termin >}}
+
+---
+##### Upcoming events:
 
 {{< termin titel="Press Training" datum="Dec. 7, 2026" uhrzeit="6:00 PM – 9:00 PM" zielgruppe="Educational Trip only" modus="online" optional="true" >}}
 <p>In Davos, we’ll encounter a lot of press from all over the world. To ensure that we’re not only visible but also featured in the press with our demands and perspectives, we’re organizing a press training session. The press training is open to everyone coming to Davos, and especially to those who want to join the press delegation.</p>

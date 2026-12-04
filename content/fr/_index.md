@@ -29,6 +29,13 @@ Si tu viens d’Allemagne, tu peux également rejoindre notre marche dans le cad
 
 Dès que nous aurons plus d’informations à partager, nous les publierons sur notre site web, sur [Instagram](https://www.instagram.com/strike.wef) et sur [Telegram](https://t.me/+2TxRe_-qBFE3MGFk). **Restez à l’écoute !**
 
+{{< highlight "#EF8023" >}}
+<p><b>Crowdfunding :</b> Nous collectons des fonds pour financer notre résistance contre le WEF !</p>
+
+{{< button ziel="https://www.crowdify.net/en/projekt/strike-wef" text="Soutenez-nous maintenant" >}}
+
+{{< /highlight >}}
+
 ---
 # Qu’est-ce que le Forum économique mondial ?
 

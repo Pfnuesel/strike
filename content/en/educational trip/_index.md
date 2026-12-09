@@ -79,8 +79,7 @@ The educational and protest trip to Davos brings together around 100 people to c
 <li><b>Sarah and Dominik</b> from the <a href="https://aiaiai-collective.de/">AiAiAi Collective</a>
 </ul>
 <h3>Registration</h3>
-<p>Please register here only if you’d like to participate in this event but haven’t already registered for the entire Educational Trip.</p>
-{{< form-2 >}}
+<p>This event already took place.</p>
 {{< /termin >}}
 
 {{< termin titel="Kick-Off Event" datum="Nov. 16, 2026" uhrzeit="6:00 PM – 9:00 PM" zielgruppe="Educational Trip only" modus="online" optional="false" color="#ffffff" >}}
@@ -96,18 +95,17 @@ Although three content-focused sessions have already taken place, we’ll offici
 <li><b>Jeff Ordower</b> has been a labor and community organizer for over 30 years, getting his start organizing school cafeteria workers and janitors in Texas in the 1990s.  He has been fortunate enough to support communities organizing all across the US, and also done some work in Colombia. Over the years, he has helped organize Uber Drivers, renewable energy workers, people fighting extraction and much more. Recently, Ordower has joined the a small group called the Other Side Project, which has supported groups running campaigns against the oligarchs supporting authoritarianism, including campaigns against Tesla and Elon Musk, and Palantir and Peter Thiel.
 </ul><p><b>Program for in-person registrants:</b> Following the presentation by Kay and Jeff, we’ll discuss lessons learned for our own protest against Big Tech in Davos.</p>
 <p><b>Program for online participants:</b> The presentation will be live-streamed from the in-person venue. After the presentation, there will be a brief talk about the Educational Trip and what to expect in Davos.</p>
-<h3>Registration for online participation</h3>
-<p>Please register here only if you wish to participate in this event but are not already registered for the entire Educational Trip.</p>
-{{< form-4 >}}
+<h3>Registration</h3>
+<p>This event already took place.</p>
 {{< /termin >}}
-
----
-##### Upcoming events:
 
 {{< termin titel="Press Training" datum="Dec. 7, 2026" uhrzeit="6:00 PM – 9:00 PM" zielgruppe="Educational Trip only" modus="online" optional="true" >}}
 <p>In Davos, we’ll encounter a lot of press from all over the world. To ensure that we’re not only visible but also featured in the press with our demands and perspectives, we’re organizing a press training session. The press training is open to everyone coming to Davos, and especially to those who want to join the press delegation.</p>
 <p>The press training covers developing narratives and practicing interview scenarios.</p>
 {{< /termin >}}
+
+---
+##### Upcoming events:
 
 {{< termin titel="Workshop: From Dystopias to Utopias" datum="Dec. 12, 2026" uhrzeit="1:00 PM – 6:00 PM" zielgruppe="Educational Trip only" modus="präsenz"  optional="false" color="#ffffff" >}}
 <p>In this workshop we take a closer look at Big Tech. We identify their ideology and look at their actions in an autocratizing world. In preparation for the protest hike, we are asking ourselves what we can do against them in Davos.</p>

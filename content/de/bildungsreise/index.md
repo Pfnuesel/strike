@@ -96,19 +96,16 @@ Obwohl bereits drei inhaltliche Termine vorbei sind, starten wir mit dem Kick-Of
 </ul>
 <p><b>Programm für Angemeldete in Präsenz:</b> Nach dem Input von Kay und Jeff diskutieren wir Learnings für unseren eigenen Protest gegen Big Tech in Davos.</p>
 <p><b>Programm für Onlineteilnehmende:</b> Der Input wird aus dem Präsenzraum live gestreamt. Nach dem Input gibt es einen kurzen Vortrag zu der Bildungsreise und was uns in Davos erwartet.</p>
-<h3>Anmeldung zur Onlineteilnahme</h3>
-<p>Melde dich hier nur an, wenn du an dieser Veranstaltung teilnehmen möchtest, aber nicht bereits zur gesamten Bildungsreise angemeldet bist.</p>
-{{< form-4 >}}
 {{< /termin >}}
-
-
----
-##### Zukünftige Veranstaltungen:
 
 {{< termin titel="Pressetraining" datum="07.12.2026" uhrzeit="18:00 - 21:00 Uhr" zielgruppe="Angemeldet für Bildungsreise" modus="online" optional="true" >}}
 <p>In Davos treffen wir auf viel Presse aus der ganzen Welt. Damit wir nicht nur sichtbar sind, sondern auch in der Presse mit unseren Forderungen und Perspektiven auftauchen, organisieren wir ein Pressetraining. Das Pressetraining ist für alle die mit nach Davos kommen offen und insbesondere für jene, die sich der Presse-Ag anschließen wollen.</p>
 <p>Das Pressetraining umfasst das Entwickeln von Narrativen und das praktische Üben von Interviewsituationen</p>
 {{< /termin >}}
+
+
+---
+##### Zukünftige Veranstaltungen:
 
 {{< termin titel="Workshop: Von Dystopien zu Utopien" datum="12.12.2026" uhrzeit="13:00 - 18:00 Uhr" zielgruppe="Angemeldet für Bildungsreise" modus="präsenz"  optional="false" farbe="#ffffff" >}}
 <p>In diesem Workshop nehmen wir Big Tech unter die Lupe. Wir identifizieren ihre Ideologie und betrachten ihr Handeln in einer sich autokratisierenden Welt. In Vorbereitung auf die Protestwanderung stellen wir uns die Frage, was wir in Davos gegen sie unternehmen können.</p> 
@@ -120,6 +117,13 @@ Obwohl bereits drei inhaltliche Termine vorbei sind, starten wir mit dem Kick-Of
 <p>Freut euch auf gemütlich-winterliche Stimmung mit Feuertonne, warmem Essen und leckeren Waffeln (alles vegan), viele weitere Überraschungen – und natürlich: Musik in ganz verschiedenen Formen und Klängen, von Punk bis Techno!</p>
 <p>Alle Erlöse der Party wandern in die Repressionskostenkasse von Strike WEF. Strike WEF protestiert Jahr für Jahr gegen, genau, das WEF. Also das World Economic Forum in Davos – die Plattform auf der Superreiche und Regierende ihre immer autoritärere Wirtschaftspolitik vorantreiben. Ganz vorne mit dabei: Big Tech, die Elon Musks dieser Welt, die Kriege, Klimakrise und Ausbeutung massiv verschärfen.</p>
 <p>Wer dem etwas entgegensetzt, kämpft für demokratische Selbstverwaltung und eine klimagerechte Welt, ist oft mit staatlicher Repression konfrontiert. Das bedeutet: Kosten. Also kommt, trinkt, esst, feiert mit uns – und spendet, so viel ihr gerade könnt!</p>
+<h3>Lineup:</h3>
+<p><b>18:00 Uhr</b> - Essen, Feuertonne, Glücksrad, Kneipenquiz, Bands</p>
+<p><b>23:00 Uhr</b> - <a href="https://soundcloud.com/daasmusic">"DAAS"</a> mit feinstem Minimal-, Jazz- und Soul House.</p>
+<p><b>00:30 Uhr</b> - "Die Schokoladenbeauftrage" mit Girl Boss HipHop, Global Bass, verziert mit Pop bis Trash aka Rhythmus, Beats und Bisslwaszummitsingen.</p>
+<p><b>02:00 Uhr</b> - <a href="https://soundcloud.com/user-124698123">"Salamandra"</a> mit dampfenden Tunes, damit unsere Tanzbeine alles bekommen, was sie sich wünschen. </p>
+
+
 <p>Wir freuen uns auf euch!</p>
 {{< /termin >}}
 
@@ -217,7 +221,7 @@ Hier unser solidarisches Preissystem. Wir würden gerne Soli-Plätze und Reiseko
 - 200,00€ kostendeckend
 - 300,00€ Soli-Preis (finanziert Soli-Platz)
 
-Übrigens, es ist so günstig, weil viele Menschen die Reise ohne Bezahlung organisieren. Auch die Solibusse werden von Aktivist\*innen gefahren.
+Übrigens, es ist so günstig, weil viele Menschen die Reise ohne Bezahlung organisieren. Auch die Solibusse werden von Aktivist\*innen gefahren. Außerdem ist die Bildungsreise durch die [Heidehof Stiftung](https://www.heidehof-stiftung.de/startseite) und die [Stiftung Care for Future](https://stiftung-care-for-future.org) gefördert. 
 
 {{< bild src="IMG_4710.jpg" caption="Der Pop-Up-Store der USA beim WEF in einer Kirche" >}}
 

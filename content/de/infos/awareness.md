@@ -1,5 +1,5 @@
 ---
-title: "Awareness Konzept 2026"
+title: "Awareness Konzept"
 authorbox: false
 sidebar: true
 summary: 'Hier findest du unser Awarenesskonzept und alles was dazugehört.'

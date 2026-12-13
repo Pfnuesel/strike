@@ -1,5 +1,5 @@
 ---
-title: "Aktionskonsens 2026"
+title: "Aktionskonsens"
 authorbox: false
 sidebar: true
 summary: 'Hier gehts zum Aktionskonsens welcher während der Wanderung für alle gilt.'
@@ -10,7 +10,7 @@ menu:
         pre: <i class="fa-solid fa-code"></i>
 ---
 
-### Aktionskonsens WEF Wanderung 2026
+### Aktionskonsens WEF Wanderung 2027
 
 
 Damit die Winterwanderung für alle Teilnehmer*innen möglichst sicher und zugänglich ist, haben wir einen Aktionskonsens ausgearbeitet. Als Aktion des friedlichen, zivilen Protests, gegen das World Economic Forum (WEF), müssen wir auf einander acht geben und wollen deshalb unser handeln nach folgenden Grundsätzen richten:

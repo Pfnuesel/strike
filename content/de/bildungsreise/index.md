@@ -103,10 +103,6 @@ Obwohl bereits drei inhaltliche Termine vorbei sind, starten wir mit dem Kick-Of
 <p>Das Pressetraining umfasst das Entwickeln von Narrativen und das praktische Üben von Interviewsituationen</p>
 {{< /termin >}}
 
-
----
-##### Zukünftige Veranstaltungen:
-
 {{< termin titel="Workshop: Von Dystopien zu Utopien" datum="12.12.2026" uhrzeit="13:00 - 18:00 Uhr" zielgruppe="Angemeldet für Bildungsreise" modus="präsenz"  optional="false" farbe="#ffffff" >}}
 <p>In diesem Workshop nehmen wir Big Tech unter die Lupe. Wir identifizieren ihre Ideologie und betrachten ihr Handeln in einer sich autokratisierenden Welt. In Vorbereitung auf die Protestwanderung stellen wir uns die Frage, was wir in Davos gegen sie unternehmen können.</p> 
 <p>Für alle, die noch Fragen zur Bildungsreise haben, wird vor dem Workshop Zeit für eine FAQ-Session sein.</p>
@@ -126,6 +122,9 @@ Obwohl bereits drei inhaltliche Termine vorbei sind, starten wir mit dem Kick-Of
 
 <p>Wir freuen uns auf euch!</p>
 {{< /termin >}}
+
+---
+##### Zukünftige Veranstaltungen:
 
 {{< termin titel="Aktionstraining und Bezugsgruppenfindung" datum="03.01.2027" uhrzeit="13:00 - 17:00 Uhr;19:00 - 21:00 Uhr" zielgruppe="Angemeldet für Bildungsreise" modus="präsenz;online" optional="true" >}}
 <p>Für alle, die bisher noch nicht an einem Aktionstraining teilgenommen haben, organisieren wir eines, das speziell auf die Protestwanderung zugeschnitten ist. Das Aktionstraining in Präsenz umfasst auch praktische Übungen, während wir im Onlineaktionstraining die Situationen nur durchsprechen.</p>

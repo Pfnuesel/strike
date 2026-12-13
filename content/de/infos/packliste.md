@@ -1,5 +1,5 @@
 ---
-title: "Packliste 2026"
+title: "Packliste"
 authorbox: false
 sidebar: true
 summary: 'Weisst du nicht was alles mitnehmen? Dann findest du hier eine Packliste!'

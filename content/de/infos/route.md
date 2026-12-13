@@ -4,12 +4,14 @@ date: 2023-07-04T12:01:33+02:00
 authorbox: false
 toc: true
 sidebar: true
-summary: 'Die Route und verschiedene Zeiten 2026!'
+summary: 'Die Route und verschiedene Zeiten 2026! Eine Aktualisierung für 2027 folgt bald'
 menu: 
     main:
         parent: Infos
         pre: <i class="fa-solid fa-code"></i>
 ---
+
+### Eine Aktualisierung für 2027 erfolgt bald.
 
 ## Route Samstag
 ### Treffpunkt

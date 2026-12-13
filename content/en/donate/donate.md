@@ -22,6 +22,13 @@ Donations can be transferred to this account:
 
 **CH82 0839 0039 9271 1000 0**
 
+{{< highlight "#EF8023" >}}
+<p><b>Crowdfunding:</b> Or donate us money trough this 2027 Crowdfunding campaign which is open until WEF2027!</p>
+
+{{< button ziel="https://www.crowdify.net/en/projekt/strike-wef" text="Support us now" >}}
+
+{{< /highlight >}}
+
 ---
 
 {{<twint>}}

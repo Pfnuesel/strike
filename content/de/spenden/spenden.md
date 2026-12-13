@@ -23,6 +23,13 @@ Gerne dürfen Spenden auf dieses Konto überwiesen werden:
 
 **CH82 0839 0039 9271 1000 0**
 
+{{< highlight "#EF8023" >}}
+<p><b>Crowdfunding:</b> Ih könnt auch bis zum WEF2027 über unsere Crowdfunding-Kampagne spenden und Goodies erhalten!</p>
+
+{{< button ziel="https://www.crowdify.net/de/projekt/strike-wef" text="Jetzt unterstützen" >}}
+
+{{< /highlight >}}
+
 ---
 
 {{<twint>}}

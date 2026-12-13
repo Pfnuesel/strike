@@ -104,9 +104,6 @@ Although three content-focused sessions have already taken place, we’ll offici
 <p>The press training covers developing narratives and practicing interview scenarios.</p>
 {{< /termin >}}
 
----
-##### Upcoming events:
-
 {{< termin titel="Workshop: From Dystopias to Utopias" datum="Dec. 12, 2026" uhrzeit="1:00 PM – 6:00 PM" zielgruppe="Educational Trip only" modus="präsenz"  optional="false" color="#ffffff" >}}
 <p>In this workshop we take a closer look at Big Tech. We identify their ideology and look at their actions in an autocratizing world. In preparation for the protest hike, we are asking ourselves what we can do against them in Davos.</p>
 <p>For anyone who still has questions about the Educational Trip, there will be time for an FAQ session before the workshop.</p>
@@ -119,6 +116,9 @@ Although three content-focused sessions have already taken place, we’ll offici
 <p>Those who oppose this, fight for democratic self-government and a climate-friendly world, are often confronted with state repression. That means: costs. So come, drink, eat, celebrate with us - and donate as much as you can!</p>
 <p>We are looking forward seeing you!</p>
 {{< /termin >}}
+
+---
+##### Upcoming events:
 
 {{< termin titel="Action Training and Finding Reference Groups" datum="January 3, 2027" uhrzeit="1:00 PM – 5:00 PM; 7:00 PM – 9:00 PM" zielgruppe="Educational Trip only" modus="präsenz;online" optional="true" >}}
 <p>For anyone who hasn’t yet participated in an action training session, we’re organizing one specifically tailored to the protest march. The in-person action training includes practical exercises, while the online session will focus solely on discussing scenarios.</p>

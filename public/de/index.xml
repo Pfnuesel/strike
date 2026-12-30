@@ -35,11 +35,11 @@
 				<description>&lt;p&gt;Für Medienanfragen kontaktieren Sie uns unter &lt;a href=&#34;mailto:strike.wef@posteo.de&#34;&gt;strike.wef@posteo.de&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Route &amp; Zeiten 2026</title>
+				<title>Route &amp; Zeiten</title>
 				<link>//localhost:1313/de/infos/route/</link>
 				<pubDate>Tue, 04 Jul 2023 12:01:33 +0200</pubDate>
 				<guid>//localhost:1313/de/infos/route/</guid>
-				<description>Die Route und verschiedene Zeiten 2026!</description>
+				<description>Die Route und verschiedene Zeiten!</description>
 			</item>
 			<item>
 				<title>Fotos</title>
@@ -60,10 +60,10 @@
 				<link>//localhost:1313/de/spenden/spenden/</link>
 				<pubDate>Tue, 04 Jul 2023 09:38:56 +0200</pubDate>
 				<guid>//localhost:1313/de/spenden/spenden/</guid>
-				<description>&lt;h2 id=&#34;unser-spendenkonto&#34;&gt;Unser Spendenkonto&lt;/h2&gt;&#xA;&lt;p&gt;Da die Wanderung leider Geld benötigt für Essen, Miete der Turnhalle, Mobilisation, etc. sind wir jedes Jahr auf Spenden angewiesen.&lt;/p&gt;&#xA;&lt;p&gt;Gerne dürfen Spenden auf dieses Konto überwiesen werden:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Verein Die Wandervögel&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;8003 Zürich&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;CH82 0839 0039 9271 1000 0&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;div id=&#34;rnw-paylink-button-ngksh&#34;&gt;&lt;/div&gt;&#xA;&lt;script type=&#34;module&#34;&gt;&#xA;  import {TwintButton} from &#34;https://unpkg.com/@raisenow/paylink-button@2/dist/TwintButton.js&#34;&#xA;  TwintButton.render(&#34;#rnw-paylink-button-ngksh&#34;, {&#xA;    &#34;solution-id&#34;: &#34;ngksh&#34;,&#xA;    &#34;solution-type&#34;: &#34;donate&#34;,&#xA;    &#34;language&#34;: &#34;de&#34;,&#xA;    &#34;size&#34;: &#34;large&#34;,&#xA;    &#34;width&#34;: &#34;fixed&#34;,&#xA;    &#34;color-scheme&#34;: &#34;dark&#34;,&#xA;  })&#xA;&lt;/script&gt;&#xA;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Danke viel mal!&lt;/p&gt;</description>
+				<description>&lt;h2 id=&#34;unser-spendenkonto&#34;&gt;Unser Spendenkonto&lt;/h2&gt;&#xA;&lt;p&gt;Da die Wanderung leider Geld benötigt für Essen, Miete der Turnhalle, Mobilisation, etc. sind wir jedes Jahr auf Spenden angewiesen.&lt;/p&gt;&#xA;&lt;p&gt;Gerne dürfen Spenden auf dieses Konto überwiesen werden:&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Verein Die Wandervögel&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;8003 Zürich&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;CH82 0839 0039 9271 1000 0&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;div style=&#34;border-left: 4px solid #EF8023; background: #E7D9EAFF; padding: 12px 16px; margin: 16px 0;&#34;&gt;&#xA;  &#xA;&lt;p&gt;&lt;b&gt;Crowdfunding:&lt;/b&gt; Ih könnt auch bis zum WEF2027 über unsere Crowdfunding-Kampagne spenden und Goodies erhalten!&lt;/p&gt;&#xA;&#xA;&#xA;&#xA;&#xA;&lt;style&gt;&#xA;  .orange-button {&#xA;    display: inline-block;&#xA;    padding: 8px 20px;&#xA;    margin-bottom: 20px;&#xA;    background: #EF8023 !important;&#xA;    color: #fff !important;&#xA;    text-decoration: none;&#xA;    border: 2px solid #EF8023;&#xA;    border-radius: 6px;&#xA;    font-weight: bold;&#xA;    transition: background 0.2s, color 0.2s;&#xA;  }&#xA;  .orange-button:hover {&#xA;    background: #fff !important;&#xA;    color: #EF8023 !important;&#xA;  }&#xA;&lt;/style&gt;&#xA;&#xA;&lt;a href=&#34;https://www.crowdify.net/de/projekt/strike-wef&#34; class=&#34;orange-button&#34;&gt;&#xA;  Jetzt unterstützen&#xA;&lt;/a&gt;&#xA;&#xA;&#xA;&lt;/div&gt;&#xA;&lt;hr&gt;&#xA;&lt;div id=&#34;rnw-paylink-button-ngksh&#34;&gt;&lt;/div&gt;&#xA;&lt;script type=&#34;module&#34;&gt;&#xA;  import {TwintButton} from &#34;https://unpkg.com/@raisenow/paylink-button@2/dist/TwintButton.js&#34;&#xA;  TwintButton.render(&#34;#rnw-paylink-button-ngksh&#34;, {&#xA;    &#34;solution-id&#34;: &#34;ngksh&#34;,&#xA;    &#34;solution-type&#34;: &#34;donate&#34;,&#xA;    &#34;language&#34;: &#34;de&#34;,&#xA;    &#34;size&#34;: &#34;large&#34;,&#xA;    &#34;width&#34;: &#34;fixed&#34;,&#xA;    &#34;color-scheme&#34;: &#34;dark&#34;,&#xA;  })&#xA;&lt;/script&gt;&#xA;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Danke viel mal!&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Aktionskonsens 2026</title>
+				<title>Aktionskonsens</title>
 				<link>//localhost:1313/de/infos/konsens/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>//localhost:1313/de/infos/konsens/</guid>
@@ -77,21 +77,21 @@
 				<description>Statement gegen nationalistisches Gedankengut.</description>
 			</item>
 			<item>
-				<title>Antirep 2026</title>
+				<title>Antirep</title>
 				<link>//localhost:1313/de/infos/antirep/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>//localhost:1313/de/infos/antirep/</guid>
 				<description>Hier gibt es alle wichtigen rechtlichen Hinweise, welche während der Wanderung relevant sein könnten.</description>
 			</item>
 			<item>
-				<title>Awareness Konzept 2026</title>
+				<title>Awareness Konzept</title>
 				<link>//localhost:1313/de/infos/awareness/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>//localhost:1313/de/infos/awareness/</guid>
 				<description>Hier findest du unser Awarenesskonzept und alles was dazugehört.</description>
 			</item>
 			<item>
-				<title>Packliste 2026</title>
+				<title>Packliste</title>
 				<link>//localhost:1313/de/infos/packliste/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>//localhost:1313/de/infos/packliste/</guid>

@@ -10,7 +10,7 @@ draft = false
 # Protestwanderung 2027
 
 {{< highlight "#EF8023" >}}
-<b>Infoanlass in Chur:</b> Hier erfährst du alles was du über die Wanderung wissen musst und kannst Menschen kennenlernen, die auch dabei sind. <b>Dienstag, 8. Dezember um 19 Uhr im Sennhof, Chur</b> {{< /highlight >}}
+<b>Soli-Party für StrikeWEF:</b> 📆 09.01. | 📍 Post Squat, Wipkingerplatz 7, Zürich | ⏰ 19:00–02:00 | Mehr Infos bei <a href="https://t.me/+2TxRe_-qBFE3MGFk">Telegram</a>.{{< /highlight >}}
 
 
 #### 📣 Strike WEF! Tech-Faschismus! Nicht mit uns! 📣

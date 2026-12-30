@@ -1,45 +1,57 @@
 ---
-title: "Route & Zeiten 2026"
+title: "Route & Zeiten"
 date: 2023-07-04T12:01:33+02:00
 authorbox: false
 toc: true
 sidebar: true
-summary: 'Die Route und verschiedene Zeiten 2026! Eine Aktualisierung für 2027 folgt bald'
+summary: 'Die Route und verschiedene Zeiten!'
 menu: 
     main:
         parent: Infos
         pre: <i class="fa-solid fa-code"></i>
 ---
 
-### Eine Aktualisierung für 2027 erfolgt bald.
 
 ## Route Samstag
+
+{{< bild src="/img/route-Samstag-2027.png" caption="Route Samstag 2027" >}}
+
 ### Treffpunkt
-10:00 Küblis
+09:30 Uhr Klosters Platz Bahnhof
 
 ### Ablauf
-Um 10:00 ist der Treffpunkt am Küblis Bahnhof.
-Wenn alle besammelt sind werden wir auf der Route nach Klosters Wandern.
-Dazwischen gibt es diverse kleine und eine Mittagspause.
+Um 09:30 Uhr ist der Treffpunkt am Kloster Platz Bahnhof. 
 
-In Klosters gibt es Abendessen und ein Abendprogramm.
+Wenn alle beisammen sind, wandern wir auf der Route nach Davos Laret. Die Mittagspause ist um 12:30 Uhr - **Bringt euer eigenes Mittagessen mit**
 
-Das Abendprogramm wird bis **23:00Uhr** dauern, das Shuttle nach Fideris wird um **20:00Uhr** bereits abfahren!
+Um 13:30 Uhr gibt es in Davos Laret eine Kundgebung mit Musik und Reden, bevor wir weiter nach Davos Wolfgang laufen.
 
-Der letzte Zug nach Fideris wird um **23:27Uhr** in Klosters Dorf fahren. Da es warscheinlich nicht genug Plätze im Bus geben wird, wäre es toll wenn Menschen mit GA oder GA-Night den Zug nehmen könnten. <3 *(Billete können auch zurückerstattet werden von uns)*
+Von Davos Wolfgang fährt der Extra-Zug die Protestierenden zurück nach Klosters.
+
+In Klosters gibt es ein Abendessen und ein Abendprogramm.
+
+Das Abendprogramm wird bis **23:00 Uhr** dauern, ab 20:00 wird es Shuttle Möglichkeiten geben zwischen Klosters und Fideris. 
+
+Der letzte Zug nach Fideris wird um **23:27 Uhr** in Klosters Dorf fahren. Da es warscheinlich nicht genug Plätze im Bus geben wird, wäre es toll wenn Menschen mit GA oder GA-Night den Zug nehmen könnten. <3 (Billete können auch zurückerstattet werden von uns)
 
 ---
 
 ## Route Sonntag
+
+{{< bild src="/img/route-Sonntag-2027.png" caption="Route Sonntag 2027" >}}
+
 ### Treffpunkte
-10:00 Klosters 
-    oder
-**10:45 Davos Larett** für Menschen welche am Sonntag dazustossen
+Diejenigen, die übernachtet haben, nehmen um 09:31 Uhr den Zug von Klosters nach Davos Wolfgang.
+Wer sich am Sonntag anschliesst, kann sich um 09:50 Uhr in Davos Wolfgang dem Protest anschliessen.
 
 ### Ablauf
-Wir werden in Klosters, oder bei einer späteren Anreise, in Davos Larett uns besammeln und dann gemeinsam nach Davos an die Platzkundgebung.
+Von Davos Wolfgang laufen wir den Wanderweg entlang bis nach Davos selbst, wo um 12:30 Uhr Mittagspause ist (Mühlestrasse).
+
+Um 13:30 Uhr läuft der Protest los bis zum Postplatz, wo die Schlusskundgebung stattfindet. Wir treten zwischen 14:30 und 15:00 Uhr bei der Kundgebung auf.
+
+Die Kundgebung dauert bis 17 Uhr.
+
 
 ### Rückreise
-Es wird einen Extrazug geben für Teilnehmende zurück nach Landquart um **18:06Uhr**. Dieser ist Gratis.
-Die Solibüsse werden bei der **Box-Davos** warten, wie letztes Jahr. 
-**Wichtig:** In Kleingruppen (2-3 Menschen) unterwegs dorthin sein! Die Polizei nimmt grössere Gruppen sonst als Ansammlung war und es gab daher Probleme in den letzten Jahren.
+Um 17:45 (Zeiten werden noch bestätigt) wird es eine Extra Zug geben für Teilnehmenden von Davos Platz nach Landquart. Dieser ist Gratis. 
+Die Solibüsse werden bei der **Box-Davos** warten, wie letztes Jahr. **Wichtig:** In Kleingruppen (2-3 Menschen) unterwegs dorthin sein! Die Polizei nimmt grössere Gruppen sonst als Ansammlung war und es gab daher Probleme in den letzten Jahren.

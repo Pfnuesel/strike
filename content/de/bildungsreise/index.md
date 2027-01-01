@@ -261,7 +261,7 @@ Die Bildungsreise aus Deutschland wird von der Ortsgruppe North von StrikeWEF or
 
 ### Anmeldung Bildungsreise {#Anmeldung}
 {{< highlight "#ef2323" >}}
-<b>Warteliste:</b> Es gibt mittlerweile eine Warteliste, sodass wir eine Teilnahme nicht garantieren können.
+<b>Warteliste:</b> Spontanität kann sich lohnen, da wahrscheinlich ein paar Leute in den Tagen vorher wegen Krankheit absagen werden.
 {{< /highlight >}}
 Falls du dich nur für einen einzelnen Termin anmelden möchtest, mach dies bitte über das Anmeldeformular in der jeweiligen Terminbeschreibung. Über dieses Anmeldeformular meldest du dich für das gesamte Programm der Bildungsreise, inklusive aller Termine vorher und nachher an.
 
